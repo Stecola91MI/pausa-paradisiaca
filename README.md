@@ -34,7 +34,7 @@ Se l'utente fornisce volontariamente una chiave API Pexels, questa viene usata s
 
 ## 6. CONTATTI
 
-Per domande sulla privacy: [LA TUA EMAIL]
+Per domande sulla privacy: [stecola_91@hotmail.it]
 
 ---
 
